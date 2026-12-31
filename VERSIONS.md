@@ -10,6 +10,8 @@ Device：**Samsung Galaxy Tab 3 10.1 Wi-Fi，GT-P5210，codename `santos10wifi`*
 | API level | **27** | `getprop ro.build.version.sdk` |
 | ROM | **LineageOS 15.1 Go — v2.8 (UNOFFICIAL)** | `getprop ro.lineage.version` = `15.1-UNOFFICIAL-santos10wifi` |
 | Build ID | `OPM7.181205.001` | `getprop ro.build.display.id` = `lineage_santos10wifi-userdebug 8.1.0 OPM7.181205.001 release-keys` |
+| **Android security patch** | **2021-10-05** ⚠️（差好遠 — Android 8.1 呢條線冇後勤；唔好攞呢部機做 banking／入資料，而且無 GApps 就唔會自己補） | `getprop ro.build.version.security_patch` |
+| Build incremental | `72b488f28a` | `getprop ro.build.version.incremental` |
 | Build type / tags | `userdebug` / `release-keys` | `ro.build.type`, `ro.build.tags` |
 | ROM build date | **2026-08-21**（v2.8 release 日期 2026-12-18） | `getprop ro.build.date` |
 | CPU ABI | `x86`（Intel Clovertrail+），`abilist = x86, armeabi-v7a, armeabi`（Houdini ARM 翻譯） | `ro.product.cpu.abilist` |
@@ -18,10 +20,9 @@ Device：**Samsung Galaxy Tab 3 10.1 Wi-Fi，GT-P5210，codename `santos10wifi`*
 | WebView | `com.android.webview` **100.0.4896.127** ← 唔准更新過呢個版 | `dumpsys package com.android.webview \| grep versionName` |
 | Recovery | **TWRP 3.4.0-3**（unofficial，santos10-dev port） | recovery 入面 `getprop ro.twrp.version` |
 | Root | LineageOS su addon（addonsu-15.1-x86）→ `/system/xbin/su`，432,172 bytes | `ls -l /system/xbin/su`；`su -c id` → `uid=0(root) ... context=u:r:sudaemon:s0` |
-| Kernel | 作者聲明：**3.4.113**（prebuilt，GCC 12.3.0 linaro）— *未喺 device 覆核*，自己 check：`adb shell uname -r` | changelog |
+| Kernel | **3.4.113-lineage-g8b43d8a6**（`#1 SMP PREEMPT Thu Dec 17 04:05:08 UTC 2026`，GCC 12.3.0 Ubuntu 22.04）— 已喺 device `uname -r` / `/proc/version` 覆核；`g8b43d8a6` 就係 kernel repo `Oreo-8.1` branch 嗰個 commit | `adb shell uname -r` |
 
-> Kernel 版本嗰行我標明「未覆核」：ROM flash 之後我有讀 `getprop`，但 `uname -r` 我冇喺 P5210 上攞
- （我哋中途接住嘅係另一部機）。要補就接返 P5210 行 `adb shell uname -r`。
+> 全部行都喺 2026-12-31 由 `adb -s <P5210 serial>` 直接讀部機覆核過，唔係抄 changelog。
 
 ## 改機前嘅狀態（記錄低，方便日後对照）
 | 項 | 值 |
