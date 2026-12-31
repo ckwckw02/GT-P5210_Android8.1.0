@@ -1,0 +1,3 @@
+9426b004d2eb81e02fabaad64bffffe33a921ffea2beac30aeb5c06611e25bef  lineage-15.1-santos10wifi-oreo-v2.8-xda.zip
+bebc92b8f6b46403a1c54bcb40b53c9ff79607d42d89e59b42849a2c0661f1f1  addonsu-15.1-x86-signed.zip
+b5cef6ddbc2c1b8f84e04546a945e31b34dd6bf0b07936ea78a01cc226b0af77  addonsu-remove-15.1-x86-signed.zip

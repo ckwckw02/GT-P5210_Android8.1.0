@@ -1,0 +1,15 @@
+# ---- 大檔：自己按 SOURCES.md 落（ROM 486 MB 超過 GitHub per-file 上限，淨列 link + hash）----
+*.zip
+
+# ---- 敏感：device dump 內含 Wi-Fi/BT calibration 等，唔 push ----
+*.bin
+efs_backup*.bin
+
+# ---- 亦唔放 recovery image / 解開嚟嘅 ramdisk（用 link + MD5 就夠）----
+*.img
+ramdump_*
+
+# ---- 中間產物 / scraping ----
+afh_twrp.html
+scripts.js
+*.log
