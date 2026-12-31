@@ -1,6 +1,10 @@
-# Samsung Galaxy Tab 3 10.1 (GT-P5210) — TWRP 3.4.0-3 + LineageOS 15.1 Go (Android 8.1)
+# GT-P5210 (Galaxy Tab 3 10.1 Wi-Fi) — TWRP 3.4.0-3 + LineageOS 15.1 Go (Android 8.1)
 
-實測重現筆記。所有命令都係 2026-12-30/31 喺一部真實 GT-P5210 上做過並覆核輸出，唔係抄嚟�教學。
+Repo：<https://github.com/ckwckw02/GT-P5210_Android8.1.0>
+Release（ROM / root 包 / TWRP 鏡像）：<https://github.com/ckwckw02/GT-P5210_Android8.1.0/releases/tag/gt-p5210-lineage15.1-go-v2.8>
+GitHub 對每個 release asset 都儲低咗 SHA256 digest，我哋已覆核佢哋同 upstream 官方 hash **完全一致**。
+
+實測重現筆記。所有命令都係 2026-12-30/31 喺一部真實 GT-P5210 上做過並覆核輸出，唔係抄嚟嘅教學。
 Device: **GT-P5210 (Wi-Fi only, codename `santos10wifi`, Intel Clovertrail+ x86, 1 GB RAM)**
 
 > ⚠️ 呢個係 **unofficial / 個人 port** 嘅 ROM，SELinux 行 Permissive。改機自己負責；
